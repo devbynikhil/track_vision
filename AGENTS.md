@@ -32,14 +32,14 @@ All work must follow the conventions of the `supervision` library
 ### Code Style
 
 - **Formatting and linting** are enforced by **pre-commit**.
-    The hook chain typically includes: ruff-check, ruff-format, codespell, mdformat,
-    prettier, pyproject-fmt, and standard pre-commit-hooks (trailing whitespace, YAML, TOML, etc.).
+  The hook chain typically includes: ruff-check, ruff-format, codespell, mdformat,
+  prettier, pyproject-fmt, and standard pre-commit-hooks (trailing whitespace, YAML, TOML, etc.).
 - **Type hints**: required on all new code. Type checking with mypy is encouraged but not
-    currently enforced systematically by pre-commit; see [.github/CONTRIBUTING.md](.github/CONTRIBUTING.md)
-    for the latest type-checking expectations.
+  currently enforced systematically by pre-commit; see [.github/CONTRIBUTING.md](.github/CONTRIBUTING.md)
+  for the latest type-checking expectations.
 - **Docstrings**: Google Python docstring style. Required for all new functions and classes.
-    Docstrings should include usage examples demonstrating the function with primitive values
-    so they serve as runnable documentation.
+  Docstrings should include usage examples demonstrating the function with primitive values
+  so they serve as runnable documentation.
 
 ### API Consistency
 
@@ -94,5 +94,5 @@ uv run pre-commit run --all-files
 
 - All pre-commit hooks must pass (formatting, linting, type checking, spell check, etc.).
 - All tests must pass before opening a PR. Note: some existing tests in the repo may
-    already be failing — your changes must not introduce new failures.
+  already be failing — your changes must not introduce new failures.
 - Fix any issues reported and re-run until clean.

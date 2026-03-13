@@ -10,8 +10,8 @@ type: software
 authors:
   - given-names: Roboflow
     email: support@roboflow.com
-repository-code: 'https://github.com/roboflow/supervision'
-url: 'https://roboflow.github.io/supervision/'
+repository-code: "https://github.com/roboflow/supervision"
+url: "https://roboflow.github.io/supervision/"
 abstract: >-
   supervision features a range of utilities for use in
   computer vision projects, from detections processing and

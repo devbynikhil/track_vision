@@ -77,8 +77,8 @@ uv run mkdocs serve
 - **Linting**: Enforced by `ruff-check` (pre-commit)
 - **Type Hints**: Required on all new code
 - **Docstrings**: Required using [Google Python style](https://google.github.io/styleguide/pyguide.html#383-functions-and-methods)
-    - Must include usage examples with primitive values
-    - Serve as runnable documentation
+  - Must include usage examples with primitive values
+  - Serve as runnable documentation
 
 ### Performance
 

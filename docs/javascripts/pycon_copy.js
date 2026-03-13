@@ -57,22 +57,16 @@ document.addEventListener("DOMContentLoaded", function () {
   }
 
   function bindCopyButtons(root) {
-    root
-      .querySelectorAll(COPY_BUTTON_SELECTOR)
-      .forEach((button) => {
-        button.removeEventListener("click", handleCopyButtonClick, true);
-        button.addEventListener("click", handleCopyButtonClick, true);
-        button.removeEventListener(
-          "pointerdown",
-          handleCopyButtonPointerDown,
-          true
-        );
-        button.addEventListener(
-          "pointerdown",
-          handleCopyButtonPointerDown,
-          true
-        );
-      });
+    root.querySelectorAll(COPY_BUTTON_SELECTOR).forEach((button) => {
+      button.removeEventListener("click", handleCopyButtonClick, true);
+      button.addEventListener("click", handleCopyButtonClick, true);
+      button.removeEventListener(
+        "pointerdown",
+        handleCopyButtonPointerDown,
+        true,
+      );
+      button.addEventListener("pointerdown", handleCopyButtonPointerDown, true);
+    });
   }
 
   function observeDynamicCopyButtons() {
@@ -181,11 +175,9 @@ function stripPythonPrompts(text) {
     // Handle prompts without space after (edge case)
     else if (trimmedLine === ">>>") {
       codeLines.push("");
-    }
-    else if (trimmedLine === "...") {
+    } else if (trimmedLine === "...") {
       codeLines.push("");
-    }
-    else if (inTripleQuotedString) {
+    } else if (inTripleQuotedString) {
       codeLines.push(trimmedLine);
       toggleTripleQuoteState(trimmedLine);
     }
